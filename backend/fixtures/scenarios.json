@@ -1,0 +1,60 @@
+{
+  "spike": {
+    "title": "Sudden pollution spike",
+    "overrides": {}
+  },
+  "upwind": {
+    "title": "Upwind fire",
+    "overrides": {
+      "direction": 290,
+      "fire_age": 3
+    }
+  },
+  "false": {
+    "title": "False pollution source",
+    "overrides": {
+      "fire_age": -3
+    }
+  },
+  "conflict": {
+    "title": "Conflicting websites",
+    "overrides": {
+      "pm25": 67,
+      "spike": 0,
+      "disagreement": 22
+    }
+  },
+  "village": {
+    "title": "Zero-station hill village",
+    "overrides": {
+      "lat": 30.46,
+      "lon": 78.08,
+      "stations": false,
+      "pm25": 32
+    }
+  },
+  "shadow": {
+    "title": "Pollution Shadow",
+    "overrides": {
+      "direction": 235,
+      "speed": 4.5
+    }
+  },
+  "parallel": {
+    "title": "Parallel Universe",
+    "overrides": {
+      "pm25": 88
+    }
+  },
+  "cure": {
+    "title": "Cure Lab challenge",
+    "overrides": {}
+  },
+  "community": {
+    "title": "Community action",
+    "overrides": {
+      "pm10": 180,
+      "pm25": 72
+    }
+  }
+}

@@ -1,0 +1,20 @@
+Made with Natural Earth. Public-domain geographic context. WGS84 degrees. Place coverage is selective.
+
+Terms: https://www.naturalearthdata.com/about/terms-of-use/
+
+ne_110m_admin_0_countries
+https://naturalearth.s3.amazonaws.com/110m_cultural/ne_110m_admin_0_countries.zip
+Source archive SHA-256 0f243aeac8ac6cf26f0417285b0bd33ac47f1b5bdb719fd3e0df37d03ea37110
+
+ne_10m_populated_places_simple
+https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_populated_places_simple.zip
+Source archive SHA-256 2963ee08f7743f13f37d5243acd77a2f7a510e26a36c7e04b920f1b381f2b251
+
+ne_10m_rivers_lake_centerlines
+https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_rivers_lake_centerlines.zip
+Source archive SHA-256 ded71b01870855ccfe19b51f2ec14c9bb48fae23c0e9f3c11974d426433b5c38
+
+ne_10m_roads
+https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_roads.zip
+Source archive SHA-256 880b235383a1e1ccf33f4ea6f82b6755a2ffbce07e3974e412b43e88fe954ae9
+
